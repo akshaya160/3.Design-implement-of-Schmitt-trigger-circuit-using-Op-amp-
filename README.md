@@ -56,7 +56,8 @@ R2=39 KΩ
 **MODEL CALCULATION:**
 <img width="1599" height="899" alt="WhatsApp Image 2026-12-07 at 2 40 19 PM" src="https://github.com/user-attachments/assets/ef39a9a6-f612-44a5-b7a2-4322734bbbf0" />
 
-
+**Output**
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-08 at 9 09 51 AM" src="https://github.com/user-attachments/assets/3c955808-5749-405f-bb65-b6f2721d6615" />
 
 
 **RESULT:**
